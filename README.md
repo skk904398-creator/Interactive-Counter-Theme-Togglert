@@ -1,0 +1,1 @@
+Title and DescriptionWrite the project title at the very  a short sentence about what the app  "A simple web app featuring an interactive counter (increment, decrement, reset) and a dark/light theme toggle."
